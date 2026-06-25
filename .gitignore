@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+.pytest_cache/
+*.swp
+*.swo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# TensorFlow / Keras
+*.keras
+*.h5
+models/autoencoder/*
+models/unet/*
+
+# PyInstaller
+*.spec
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Matplotlib / Images (generated)
+*.png
+*.jpg
+*.jpeg
+!**/__init__.py
